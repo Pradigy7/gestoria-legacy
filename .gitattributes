@@ -1,0 +1,7 @@
+# Los ficheros de ancho fijo NO se tocan. Si Git los convierte a CRLF al
+# hacer checkout en Windows, cada registro gana un byte y la lectura por
+# posicion deja de cuadrar. Es exactamente el fallo que describe el README.
+*.DAT -text
+
+# El resto, LF en el repositorio.
+* text=auto eol=lf
